@@ -1,10 +1,10 @@
 export const EVENT_CONFIG = {
-  date: "6 июня",
+  date: "13 июня",
   location: "Madrid",
   venue: "Palacio Santoña",
   venueAddress: "C. de las Huertas, 13, Centro, 28012 Madrid",
   time: "17:00",
-  registrationDeadline: "23 мая",
+  registrationDeadline: "30 мая",
   eventName: "Beauty Day",
   eventNumber: "No. 04",
 } as const
